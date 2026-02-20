@@ -1,3 +1,23 @@
 <resources>
-    <string name="app_name">ArtSpace</string>
+    <string name="app_name">Art Space</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <string name="golden_gate">Golden Gate Bridge</string>
+    <string name="tower_bridge">Tower Bridge</string>
+    <string name="brooklyn_bridge">Brooklyn Bridge</string>
+    <string name="millau_viaduct">Millau Viaduct</string>
+    <string name="rialto_bridge">Rialto Bridge</string>
+
+    <string name="author_1">Kat Kuan</string>
+    <string name="author_2">John Smith</string>
+    <string name="author_3">Emily Clark</string>
+    <string name="author_4">Pierre Dubois</string>
+    <string name="author_5">Marco Rossi</string>
+
+    <string name="desc_golden_gate">Photo of Golden Gate Bridge</string>
+    <string name="desc_tower">Photo of Tower Bridge</string>
+    <string name="desc_brooklyn">Photo of Brooklyn Bridge</string>
+    <string name="desc_millau">Photo of Millau Viaduct</string>
+    <string name="desc_rialto">Photo of Rialto Bridge</string>
 </resources>
