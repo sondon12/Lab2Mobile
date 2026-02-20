@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Арт Галерея</string>
+    <string name="previous">Назад</string>
+    <string name="next">Вперед</string>
+
+    <string name="golden_gate">Мост Золотые Ворота</string>
+    <string name="tower_bridge">Тауэрский мост</string>
+    <string name="brooklyn_bridge">Бруклинский мост</string>
+    <string name="millau_viaduct">Виадук Мийо</string>
+    <string name="rialto_bridge">Мост Риальто</string>
+
+    <string name="author_1">Кэт Куан</string>
+    <string name="author_2">Джон Смит</string>
+    <string name="author_3">Эмили Кларк</string>
+    <string name="author_4">Пьер Дюбуа</string>
+    <string name="author_5">Марко Росси</string>
+
+    <string name="desc_golden_gate">Фото моста Золотые Ворота</string>
+    <string name="desc_tower">Фото Тауэрского моста</string>
+    <string name="desc_brooklyn">Фото Бруклинского моста</string>
+    <string name="desc_millau">Фото виадука Мийо</string>
+    <string name="desc_rialto">Фото моста Риальто</string>
+</resources>
